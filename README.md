@@ -18,7 +18,7 @@ Pika 2.2 video generation free — text to video, image to video, and video edit
 
 ## Download
 
-[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://forumconnect.uk/pikaai2)
+[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/pikaai2)
 
 > The archive password is shown on the download page.
 
