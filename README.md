@@ -45,3 +45,4 @@ Yes — all special effects unlocked.
 ## License
 
 MIT
+ 
